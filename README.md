@@ -14,7 +14,7 @@ School Trip Seat Booking is a small set of rules that helps students, teachers, 
 3. Ask a teammate to review and approve the pull request before merging it.
 
 ## Team
-- محمد الحداد
-- محمد الطويل
-- هادي الناصري
-- هشام آل حمود
+- محمد الحداد (@immmh5) — Product Owner
+- محمد الطويل (@qam3) — Software Developer
+- هادي الناصري (@qam3km) — QA Tester
+- هشام آل حمود (@IMmmh) — QA Engineer
